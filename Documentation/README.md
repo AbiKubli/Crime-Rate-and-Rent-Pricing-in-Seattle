@@ -1,4 +1,4 @@
-# Seattle Crime and Apartment Rent (Pullman 5)
+# Seattle Crime and Apartment Rent
 
 ## Data and Sources
 
